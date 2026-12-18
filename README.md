@@ -67,5 +67,5 @@ I'm always looking to learn new technologies, build projects, and improve my pro
 </p>
 
 <p align="center">
-  Made with 💗 by Alice Nascimento
+  Made with 💗 by Alice Moreira
 </p>
